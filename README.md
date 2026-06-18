@@ -153,6 +153,7 @@ Frameworks for measuring and testing AI application quality.
 | **TruLens** | Evaluation and tracing for groundedness and relevance (Snowflake) | [Website](https://www.trulens.org) · [GitHub](https://github.com/truera/trulens) |
 | **Promptfoo** | CLI and library for testing and evaluating LLM outputs | [Website](https://www.promptfoo.dev) · [GitHub](https://github.com/promptfoo/promptfoo) |
 | **Giskard** | Testing framework for ML models with vulnerability scanning | [Website](https://www.giskard.ai) · [GitHub](https://github.com/Giskard-AI/giskard) |
+| **Future AGI** | Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0. | [Website](https://futureagi.com) · [GitHub](https://github.com/future-agi/future-agi) |
 
 ## Guardrails & Safety
 
