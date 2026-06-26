@@ -41,6 +41,8 @@ Whether you're building a simple RAG application or a complex multi-agent system
 
 ## Agent Frameworks
 
+| **Loopy** | Kanban-based agent operating system that orchestrates 43 coding-agent CLIs (Codex, Claude Code, Cursor, Gemini) with complexity-aware routing, named subagents, and verifiable execution receipts. Core loop runs fully locally. | [GitHub](https://github.com/arjunkshah/loopy) |
+
 Frameworks for building autonomous AI agents with control flows, tool use, and multi-agent orchestration.
 
 | Tool | Description | Links |
