@@ -229,6 +229,7 @@ Tools for versioning, testing, and optimizing prompts.
 | **Langfuse** | Prompt management with versioning alongside observability | [Website](https://www.langfuse.com) |
 | **Agenta** | Open-source LLMOps platform for prompt engineering | [Website](https://www.agenta.ai) · [GitHub](https://github.com/Agenta-AI/agenta) |
 | **Pezzo** | Open-source LLMOps platform | [Website](https://pezzo.ai) · [GitHub](https://github.com/pezzolabs/pezzo) |
+| **SuperCompress** | Learned prompt compression that reduces LLM token costs by ~65% using a ~5K-param CPU policy (~60ms latency) | [Website](https://supercompress.vercel.app) · [GitHub](https://github.com/arjunkshah/supercompress) |
 
 ## Fine-tuning Platforms
 
