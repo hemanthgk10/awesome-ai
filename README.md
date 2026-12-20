@@ -102,6 +102,7 @@ Infrastructure for maintaining context, conversation history, and learned inform
 | **Mem0** | Memory layer for AI applications enabling persistent memory across interactions | [Website](https://mem0.ai) · [GitHub](https://github.com/mem0ai/mem0) |
 | **Supermemory** | Universal Memory API for AI apps with unified storage and access | [Website](https://supermemory.ai) · [GitHub](https://github.com/supermemory/supermemory) |
 | **MemGPT (Letta)** | System enabling LLMs to manage their own memory for extended context | [Website](https://letta.com) · [GitHub](https://github.com/letta-ai/letta) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 ## RAG Tools
 
